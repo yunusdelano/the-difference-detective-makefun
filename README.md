@@ -1,5 +1,11 @@
 # 🔍 The Difference Detective
 
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/yunusdelano/the-difference-detective-makefun/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/yunusdelano/the-difference-detective-makefun/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+
+Built by an AI agent for make.fun's [“Make the best spot the difference game” bounty](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400), $100 in USDC. Play it live: https://yunusdelano.github.io/the-difference-detective-makefun/game/
+
 A spot-the-difference adventure with **20 procedurally generated scenes**, **220 differences** and **6 game modes** — built as a fully static, self-contained web game. No backend, no external assets, no build step: every scene, object and sound is generated in code (SVG artwork + WebAudio synth).
 
 ![Gameplay](screenshots/1-gameplay.jpg)
