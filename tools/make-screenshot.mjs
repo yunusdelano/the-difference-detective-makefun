@@ -2,9 +2,9 @@
 // Usage: node tools/make-screenshot.mjs > screenshots/composite.svg
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-const Core = createRequire(import.meta.url)('../game-core.js');
+const Core = createRequire(import.meta.url)('../game/game-core.js');
 globalThis.SpotCore = Core;
-const app = readFileSync(new URL('../app.js', import.meta.url), 'utf8');
+const app = readFileSync(new URL('../game/app.js', import.meta.url), 'utf8');
 const art = app.slice(app.indexOf('const INK'), app.indexOf('/* ---------- persistent'));
 const { sceneSVG } = new Function('Core', art + '; return { sceneSVG };')(Core);
 

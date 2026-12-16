@@ -1,6 +1,6 @@
 import assert from 'node:assert';
 import { createRequire } from 'node:module';
-const Core = createRequire(import.meta.url)('./game-core.js');
+const Core = createRequire(import.meta.url)('./game/game-core.js');
 
 let checks = 0;
 const ok = (cond, msg) => { assert.ok(cond, msg); checks++; };
